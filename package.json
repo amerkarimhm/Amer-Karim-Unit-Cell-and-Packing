@@ -1,0 +1,8 @@
+{
+"name": "amer-karim-unit-cell-and-packing",
+"private": true,
+"scripts": {
+"test": "node --test"
+},
+"license": "MIT"
+}
