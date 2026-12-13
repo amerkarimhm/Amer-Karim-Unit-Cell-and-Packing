@@ -2,9 +2,9 @@
 'use strict';
 const NA=6.02214076e23;
 const LATTICE={
-  SC:{z:1,pack:Math.PI/6,rOverA:0.5,name:'المكعب البسيط'},
-  BCC:{z:2,pack:Math.sqrt(3)*Math.PI/8,rOverA:Math.sqrt(3)/4,name:'المكعب مركزي الجسم'},
-  FCC:{z:4,pack:Math.sqrt(2)*Math.PI/6,rOverA:Math.sqrt(2)/4,name:'المكعب مركزي الأوجه'}
+  SC:{z:1,pack:Math.PI/6,rOverA:0.5,name:'المكعبة البسيطة'},
+  BCC:{z:2,pack:Math.sqrt(3)*Math.PI/8,rOverA:Math.sqrt(3)/4,name:'المكعبة مركزي الجسم'},
+  FCC:{z:4,pack:Math.sqrt(2)*Math.PI/6,rOverA:Math.sqrt(2)/4,name:'المكعبة مركزي الأوجه'}
 };
 function num(raw,label){const s=String(raw).trim().replace(/[\u0660-\u0669]/g,c=>String(c.charCodeAt(0)-1632)).replace(/[\u06f0-\u06f9]/g,c=>String(c.charCodeAt(0)-1776)).replace(/[\u066b\u060c]/g,'.').replace(/[\u2212\u2013]/g,'-');if(!/^[+-]?\d+(\.\d+)?$/.test(s))throw Error('اكتب '+label+' رقمًا.');return +s;}
 function fmt(x){if(x===0)return '0';const a=Math.abs(x);if(a>=1e7||a<1e-4)return x.toExponential(4).replace(/^-/,'−');let s=x.toPrecision(6);if(s.indexOf('e')>=0)s=x.toFixed(10);s=s.replace(/(\.\d*?)0+$/,'$1').replace(/\.$/,'');return s.replace(/^-/,'−');}
